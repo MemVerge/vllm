@@ -195,3 +195,9 @@ KVConnectorFactory.register_connector(
     "vllm.distributed.kv_transfer.kv_connector.v1.mooncake_connector",
     "MooncakeConnector",
 )
+
+KVConnectorFactory.register_connector(
+    "GismoConnector",
+    "vllm.distributed.kv_transfer.kv_connector.v1.gismo_connector",
+    "GismoConnector",
+)
